@@ -1,0 +1,148 @@
+/* Tipografía Y2K / Whimsical Curly (estilo imagen "pretty") y Bodoni / Playfair */
+@import url('https://fonts.googleapis.com/css2?family=Henny+Penny&family=Emilys+Candy&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap');
+
+.font-curly {
+  font-family: 'Henny Penny', 'Emilys Candy', cursive, sans-serif;
+  letter-spacing: 0.04em;
+}
+
+/* Animación de apertura suave del modal */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.25s ease-out forwards;
+}
+
+/* Fallback visual cuando la imagen aún no existe o está cargando */
+.img-fallback {
+  background: linear-gradient(135deg, #FFF0F5 0%, #FCE8EE 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #8C827A;
+  font-family: 'Playfair Display', serif;
+}
+
+/* Transiciones elegantes en miniaturas interactivas */
+.miniatura-cartera {
+  transition: all 0.2s ease;
+}
+
+.miniatura-cartera.seleccionada {
+  border-color: #1C1917 !important;
+  background-color: #FFF5F7;
+  box-shadow: 0 0 0 2px #1C1917;
+}
+
+/* Badge estilizado para disponibilidad */
+.badge-disponible {
+  background-color: #ECFDF5;
+  color: #065F46;
+  border: 1px solid #A7F3D0;
+}
+
+.badge-agotada {
+  background-color: #FFFBEB;
+  color: #92400E;
+  border: 1px solid #FDE68A;
+}
+
+/* Render nítido del elemento canvas */
+#canvas-ficha {
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}
+
+/* Optimizaciones Responsive y Táctiles */
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Scroll horizontal táctil para miniaturas en móvil */
+#selector-miniaturas {
+  scrollbar-width: thin;
+  scrollbar-color: #FAD2DF transparent;
+  -webkit-overflow-scrolling: touch;
+}
+
+#selector-miniaturas::-webkit-scrollbar {
+  height: 5px;
+}
+
+#selector-miniaturas::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+#selector-miniaturas::-webkit-scrollbar-thumb {
+  background: #FAD2DF;
+  border-radius: 9999px;
+}
+
+/* Prevención de auto-zoom molesto en Safari iOS al tocar inputs */
+input, textarea, select {
+  font-size: 16px !important;
+}
+@media (min-width: 640px) {
+  input, textarea, select {
+    font-size: 0.875rem !important;
+  }
+}
+
+/* Slider horizontal con Snap táctil y puntos (estilo Dior Galliano) */
+.slider-cartera {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.slider-cartera::-webkit-scrollbar {
+  display: none;
+}
+
+.slide-item {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+}
+
+/* Indicadores de puntos */
+.dot-indicador {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #D6D3D1;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.dot-indicador.activo {
+  background-color: #57534E;
+  transform: scale(1.25);
+}
+
+/* Lupa / Indicador visual de zoom */
+.zoom-trigger {
+  cursor: zoom-in;
+}
+
+/* Modal de Zoom Lightbox */
+#modal-zoom {
+  touch-action: pan-y pinch-zoom;
+}
+
+
+

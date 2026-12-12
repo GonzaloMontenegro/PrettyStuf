@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petty Stuff · Colección Exclusiva de Carteras</title>
+  
+  <!-- Metadatos de Seguridad -->
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  
+  <!-- Tipografías Google Fonts: Henny Penny / Emilys Candy (estilo rizado Y2K pretty), Playfair Display e Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Emilys+Candy&family=Henny+Penny&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS por CDN configurado con la paleta rosa pale de Beauty & Brains -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            curly: ['"Henny Penny"', '"Emilys Candy"', 'cursive', 'sans-serif'],
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              cream: '#FFF1F5',      // Rosa pale delicado exacto (imagen 2)
+              pale: '#FDE7EE',       // Rosa pale secundario
+              softpink: '#FAD2DF',   // Rosa acento suave
+              accent: '#C76A86',     // Tono cereza/rosado elegante para detalles
+              dark: '#1C1917',
+              charcoal: '#2E2A27'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-brand-cream text-brand-dark font-sans antialiased selection:bg-brand-softpink selection:text-brand-dark">
+
+  <!-- Navegación Minimalista y Responsive -->
+  <header class="sticky top-0 z-40 bg-[#FFF1F5]/90 backdrop-blur-md border-b border-brand-pale transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
+      <a href="#" class="font-curly text-2xl sm:text-4xl text-brand-dark hover:opacity-85 transition-opacity">
+        pretty stuff
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-xs uppercase tracking-widest font-medium text-stone-600">
+        <a href="#catalogo" class="hover:text-brand-dark transition-colors">Colección</a>
+        <a href="#reserva" class="hover:text-brand-dark transition-colors">Reserva & Encargos</a>
+      </nav>
+      <a href="#catalogo" class="text-[11px] sm:text-xs uppercase tracking-wider px-3 sm:px-4 py-2 border border-brand-dark hover:bg-brand-dark hover:text-white transition-all duration-300 bg-white/70">
+        Ver Colección
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section con estética Beauty & Brains / Pretty Stuff -->
+  <section class="relative pt-12 pb-16 sm:pt-20 sm:pb-24 md:py-28 px-4 sm:px-6 border-b border-brand-pale overflow-hidden">
+    <div class="max-w-4xl mx-auto text-center">
+      <span class="inline-block text-[11px] sm:text-xs uppercase tracking-widest text-brand-accent mb-3 sm:mb-4 font-semibold px-3 sm:px-4 py-1.5 bg-brand-pale/70 rounded-full border border-brand-softpink/50">
+        Edición Limitada · Cápsula Exclusiva
+      </span>
+      <h1 class="font-curly text-4xl sm:text-6xl md:text-8xl font-normal tracking-wide leading-none mb-3 sm:mb-4 text-brand-dark break-words">
+        pretty stuff
+      </h1>
+      <p class="font-serif italic text-base sm:text-xl md:text-2xl text-stone-700 mb-4 sm:mb-6 font-normal">
+        beauty & brains, elegance in every bag.
+      </p>
+      <p class="text-stone-600 text-sm sm:text-base md:text-lg max-w-2xl mx-auto font-light leading-relaxed mb-8 sm:mb-10 px-2">
+        Una cápsula de 5 carteras icónicas confeccionadas para destacar. Disponibles para entrega inmediata o pedidos por encargo coordinados directamente vía Instagram.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 w-full max-w-sm sm:max-w-none mx-auto">
+        <a href="#catalogo" class="w-full sm:w-auto px-6 sm:px-8 py-3.5 bg-brand-dark text-white text-xs uppercase tracking-widest hover:bg-stone-800 transition-all duration-300 shadow-sm text-center">
+          Explorar las 5 Piezas
+        </a>
+        <a href="#reserva" class="w-full sm:w-auto px-6 sm:px-8 py-3.5 border border-stone-400 bg-white/70 text-xs uppercase tracking-widest hover:border-brand-dark transition-all duration-300 text-center">
+          Hacer Encargo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catálogo de 5 Carteras -->
+  <section id="catalogo" class="py-14 sm:py-20 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-14">
+      <div>
+        <p class="text-[11px] sm:text-xs uppercase tracking-widest text-brand-accent mb-1 sm:mb-2 font-medium">Selección de temporada</p>
+        <h2 class="font-curly text-3xl sm:text-5xl text-brand-dark font-normal">La Colección</h2>
+      </div>
+      <p class="text-stone-600 text-xs sm:text-sm mt-2 md:mt-0 max-w-md font-light">
+        Piezas de autor únicas y numeradas. Selecciona la tuya para iniciar tu reserva inmediata o sumarte a la lista de encargo.
+      </p>
+    </div>
+
+    <!-- Grid de Carteras (Inyectado dinámicamente con JS) -->
+    <div id="grid-carteras" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 md:gap-10">
+      <!-- Tarjetas renderizadas dinámicamente desde app.js -->
+    </div>
+  </section>
+
+  <!-- Banner Editorial Intermedio -->
+  <section class="bg-brand-pale/60 py-10 sm:py-14 px-4 sm:px-6 border-y border-brand-softpink/60">
+    <div class="max-w-4xl mx-auto text-center space-y-2 sm:space-y-3">
+      <h3 class="font-curly text-xl sm:text-3xl text-stone-800">¿Cómo reservar tu Pretty Bag?</h3>
+      <p class="text-stone-600 text-xs sm:text-sm leading-relaxed max-w-xl mx-auto px-2">
+        Completas tus datos, descargas tu <strong>Ficha Oficial en imagen</strong> generada al instante y nos envías un DM por Instagram para confirmar tu entrega o confección.
+      </p>
+    </div>
+  </section>
+
+  <!-- Formulario de Reserva / Encargo -->
+  <section id="reserva" class="py-14 sm:py-20 px-4 sm:px-6 max-w-3xl mx-auto">
+    <div class="text-center mb-8 sm:mb-10">
+      <span class="text-[11px] sm:text-xs uppercase tracking-widest text-brand-accent font-semibold">Atención Personalizada</span>
+      <h2 class="font-curly text-3xl sm:text-4xl font-normal mt-1 sm:mt-2">Reserva tu Pieza</h2>
+      <p class="text-stone-600 text-xs sm:text-sm mt-1 sm:mt-2 px-2">Elige el modelo y completa tus datos para generar tu orden y ficha de Instagram.</p>
+    </div>
+
+    <form id="formulario-reserva" class="bg-white/95 p-5 sm:p-10 border border-brand-softpink shadow-sm space-y-5 sm:space-y-6 rounded-sm">
+      
+      <!-- Selector visual de cartera con scroll horizontal fluido en móvil -->
+      <div>
+        <label class="block text-xs uppercase tracking-wider font-medium text-stone-700 mb-2 sm:mb-3">
+          1. Selecciona la cartera deseada <span class="text-brand-accent">*</span>
+        </label>
+        
+        <!-- Contenedor responsive con scroll horizontal táctil y snap en pantallas pequeñas -->
+        <div id="selector-miniaturas" class="grid grid-flow-col auto-cols-[135px] sm:auto-cols-auto sm:grid-cols-5 gap-2.5 sm:gap-3 overflow-x-auto pb-2 sm:pb-0 snap-x">
+          <!-- Miniaturas interactivas inyectadas por app.js -->
+        </div>
+        <input type="hidden" id="cartera_id" name="cartera_id" required>
+        <p id="cartera-seleccionada-info" class="text-xs text-stone-500 mt-2 italic min-h-[1.2rem]"></p>
+      </div>
+
+      <!-- Datos del Cliente -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label for="nombre" class="block text-xs uppercase tracking-wider font-medium text-stone-700 mb-1">
+            Nombre completo <span class="text-brand-accent">*</span>
+          </label>
+          <input type="text" id="nombre" name="nombre" required 
+                 maxlength="60"
+                 pattern="^[A-Za-zÀ-ÿ\s]{2,60}$"
+                 title="Por favor ingresa un nombre válido (solo letras y espacios, mín. 2 caracteres)"
+                 autocomplete="name"
+                 placeholder="Ej: Sofía Martínez"
+                 class="w-full text-sm px-3.5 py-3 border border-stone-300 focus:border-brand-dark focus:outline-none transition-colors bg-white rounded-none">
+        </div>
+        <div>
+          <label for="instagram" class="block text-xs uppercase tracking-wider font-medium text-stone-700 mb-1">
+            Usuario de Instagram <span class="text-brand-accent">*</span>
+          </label>
+          <div class="relative flex items-center">
+            <span class="absolute left-3.5 text-stone-400 text-sm">@</span>
+            <input type="text" id="instagram" name="instagram" required 
+                   maxlength="30"
+                   pattern="^[A-Za-z0-9._]{1,30}$"
+                   title="El usuario de Instagram solo puede contener letras, números, puntos y guiones bajos"
+                   autocomplete="off"
+                   placeholder="tu_usuario"
+                   class="w-full text-sm pl-8 pr-3.5 py-3 border border-stone-300 focus:border-brand-dark focus:outline-none transition-colors bg-white rounded-none">
+          </div>
+        </div>
+      </div>
+
+      <!-- Tipo de Solicitud -->
+      <div>
+        <label class="block text-xs uppercase tracking-wider font-medium text-stone-700 mb-2">
+          2. Tipo de solicitud <span class="text-brand-accent">*</span>
+        </label>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 text-sm">
+          <label class="flex items-center gap-3 p-3.5 border border-stone-200 cursor-pointer hover:border-brand-dark transition-colors bg-[#FFF8FA]">
+            <input type="radio" name="tipo_solicitud" value="Reserva inmediata" checked class="accent-brand-dark h-4 w-4">
+            <div>
+              <p class="font-medium text-xs sm:text-sm">Reserva Inmediata</p>
+              <p class="text-[11px] text-stone-500">Para piezas disponibles en stock</p>
+            </div>
+          </label>
+          <label class="flex items-center gap-3 p-3.5 border border-stone-200 cursor-pointer hover:border-brand-dark transition-colors bg-[#FFF8FA]">
+            <input type="radio" name="tipo_solicitud" value="Encargo / Lista de espera" class="accent-brand-dark h-4 w-4">
+            <div>
+              <p class="font-medium text-xs sm:text-sm">Encargo / Lista de espera</p>
+              <p class="text-[11px] text-stone-500">Confección a pedido o pieza agotada</p>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <!-- Comentarios adicionales -->
+      <div>
+        <label for="comentarios" class="block text-xs uppercase tracking-wider font-medium text-stone-700 mb-1">
+          Comentario o preferencia especial (Opcional)
+        </label>
+        <textarea id="comentarios" name="comentarios" rows="3" 
+                  maxlength="300"
+                  placeholder="Ej: Me gustaría en tono rosa pastel / Consulta sobre método de envío..."
+                  class="w-full text-sm p-3 border border-stone-300 focus:border-brand-dark focus:outline-none transition-colors bg-white rounded-none"></textarea>
+      </div>
+
+      <!-- Botón de Envío -->
+      <button type="submit" class="w-full py-4 bg-brand-dark text-white text-xs uppercase tracking-widest hover:bg-stone-800 transition-all duration-300 shadow active:scale-[0.99]">
+        Confirmar y Generar Ficha para Instagram
+      </button>
+    </form>
+  </section>
+
+  <!-- Modal / Panel de Confirmación con Ficha Canvas -->
+  <div id="modal-confirmacion" class="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm hidden flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
+    <div class="bg-white max-w-lg w-full p-5 sm:p-8 my-auto relative border border-brand-softpink shadow-2xl animate-fade-in max-h-[92vh] overflow-y-auto rounded-sm">
+      
+      <!-- Botón Cerrar táctil amplio -->
+      <button id="btn-cerrar-modal" class="absolute top-3 right-3 sm:top-4 sm:right-4 w-9 h-9 flex items-center justify-center text-stone-500 hover:text-stone-800 text-2xl font-light hover:bg-stone-100 rounded-full transition-colors">
+        ✕
+      </button>
+
+      <div class="text-center mb-5 pr-6 sm:pr-0">
+        <span class="text-[11px] uppercase tracking-widest text-brand-accent bg-[#FDE7EE] px-3 py-1 rounded-full font-medium">
+          ✓ Solicitud Lista
+        </span>
+        <h3 class="font-curly text-2xl sm:text-3xl font-normal mt-2 text-stone-900">pretty stuff</h3>
+        <p class="text-xs text-stone-500 mt-1 font-sans">Ficha oficial generada para enviar por DM:</p>
+      </div>
+
+      <!-- Canvas preview (Render visual responsive) -->
+      <div class="border border-brand-softpink/60 bg-[#FFF5F8] p-2 flex justify-center items-center rounded overflow-hidden mb-5">
+        <canvas id="canvas-ficha" width="600" height="750" class="w-full h-auto max-w-[240px] sm:max-w-[280px] shadow-sm bg-white"></canvas>
+      </div>
+
+      <!-- Resumen de texto a copiar -->
+      <div class="bg-brand-cream p-3 sm:p-4 border border-brand-pale text-xs space-y-2 mb-5">
+        <div class="flex justify-between items-center text-stone-700">
+          <span class="font-semibold uppercase tracking-wider text-brand-accent text-[11px] sm:text-xs">Mensaje preparado:</span>
+          <span id="resumen-codigo" class="font-mono text-stone-900 bg-white px-2 py-0.5 border border-stone-200 rounded text-[11px]"></span>
+        </div>
+        <p id="resumen-texto" class="text-stone-700 leading-relaxed font-mono whitespace-pre-line bg-white p-2.5 border border-brand-softpink/40 text-[11px] sm:text-xs break-words"></p>
+      </div>
+
+      <!-- Acciones principales optimizadas para móvil -->
+      <div class="space-y-2.5 sm:space-y-3">
+        <button id="btn-descargar-ficha" class="w-full py-3.5 bg-brand-dark text-white text-xs uppercase tracking-widest hover:bg-stone-800 transition-colors flex items-center justify-center gap-2 active:scale-[0.99]">
+          <span>↓</span> Descargar Ficha (PNG)
+        </button>
+
+        <button id="btn-copiar-mensaje" class="w-full py-3 border border-stone-400 text-stone-800 text-xs uppercase tracking-widest hover:bg-stone-50 transition-colors flex items-center justify-center gap-2 active:scale-[0.99]">
+          <span>📋</span> <span id="btn-copiar-label">Copiar Mensaje</span>
+        </button>
+
+        <a id="link-instagram-dm" href="#" target="_blank" rel="noopener noreferrer"
+           class="w-full py-3.5 bg-gradient-to-r from-pink-500 via-rose-500 to-purple-600 text-white text-xs uppercase tracking-widest text-center font-medium block hover:opacity-95 transition-opacity shadow-sm active:scale-[0.99]">
+          Abrir Instagram DM y Enviar
+        </a>
+      </div>
+
+      <p class="text-[10px] sm:text-[11px] text-stone-400 text-center mt-3 sm:mt-4">
+        * Al abrir el chat de Instagram, adjunta la imagen descargada y pega el mensaje copiado.
+      </p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="border-t border-brand-pale py-12 px-6 text-center text-xs text-stone-500 space-y-2 bg-[#FFF1F5]">
+    <p class="font-curly text-2xl text-stone-800">pretty stuff</p>
+    <p>© 2026 Pretty Stuff. Piezas exclusivas para ventas directas y pedidos por encargo vía Instagram.</p>
+  </footer>
+
+  <!-- Modal de Zoom / Detalle de Cartera (Lightbox) -->
+  <div id="modal-zoom" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-md hidden flex items-center justify-center p-4 select-none">
+    <button id="btn-cerrar-zoom" class="absolute top-4 right-4 text-white/80 hover:text-white text-3xl font-light w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-colors z-10">
+      ✕
+    </button>
+    <div class="relative max-w-4xl w-full max-h-[85vh] flex flex-col items-center justify-center overflow-hidden">
+      <img id="img-zoom-display" src="" alt="Detalle de cartera" 
+           class="max-h-[80vh] w-auto max-w-full object-contain cursor-zoom-out shadow-2xl transition-transform duration-300 transform scale-100">
+      <p id="zoom-caption" class="text-xs text-white/70 mt-3 font-light tracking-wide text-center"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
