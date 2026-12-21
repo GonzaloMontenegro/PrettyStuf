@@ -38,10 +38,11 @@
   transition: all 0.2s ease;
 }
 
-.miniatura-cartera.seleccionada {
-  border-color: #1C1917 !important;
-  background-color: #FFF5F7;
-  box-shadow: 0 0 0 2px #1C1917;
+.miniatura-cartera.seleccionada,
+.miniatura-tarjetero.seleccionada {
+  border-color: #D91E77 !important;
+  background-color: #FDE7EE !important;
+  box-shadow: none;
 }
 
 /* Badge estilizado para disponibilidad */

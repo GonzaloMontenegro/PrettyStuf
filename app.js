@@ -7,7 +7,8 @@
 // 1. CONFIGURACIÓN EDITABLE
 const CONFIG = {
   NOMBRE_MARCA: "pretty stuff",
-  USUARIO_INSTAGRAM: "prettystuff.oficial", // Reemplaza con tu usuario real (sin @)
+  USUARIO_INSTAGRAM: "prettystuff.cl", // Usuario oficial de Instagram
+  WHATSAPP_NUMERO: "56957243475",     // Número de WhatsApp sin '+'
 };
 
 // 2. ARREGLO CENTRALIZADO DE LAS 5 CARTERAS
@@ -15,70 +16,129 @@ const CONFIG = {
 const CARTERAS = [
   {
     id: 1,
-    nombre: "Diva Pink Vintage 2000",
-    precio: 2690,
-    moneda: "€",
-    material: "Piel grabada rosa pastel · Herrajes metálicos plateados con logo de autor",
+    nombre: "Green Camo Bag",
+    precio: 30000,
+    moneda: "$",
+    material: "Lona estampada camuflaje verde · Asas y detalles en tono crema",
     estado: "Disponible",
     imagenes: [
-      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=800&q=80"
+      "./assets/cartera-1.jpg"
     ],
-    descripcion: "Silueta escultórica inspirada en la era John Galliano. Cierre metálico de alta orfebrería."
+    tarjetero: {
+      nombre: "Tarjetero Green Camo",
+      precio: 10000,
+      moneda: "$",
+      imagen: "./assets/tarjetero-1.jpg"
+    },
+    descripcion: "Edición estilo bowler con correa desmontable y herrajes metálicos."
   },
   {
     id: 2,
-    nombre: "Baguette Noire Atelier",
-    precio: 1450,
-    moneda: "€",
-    material: "Cuero vacuno graneado italiano · Forro de gamuza interior",
+    nombre: "Monita on Pink",
+    precio: 30000,
+    moneda: "$",
+    material: "Lona estampada camuflaje rosa · Detalles en tono crema",
     estado: "Disponible",
     imagenes: [
-      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80"
+      "./assets/cartera-2.jpg"
     ],
-    descripcion: "Clásico contemporáneo para llevar bajo el hombro con estructura limpia y atemporal."
+    tarjetero: {
+      nombre: "Tarjetero Monita on Pink",
+      precio: 10000,
+      moneda: "$",
+      imagen: "./assets/tarjetero-2.jpg"
+    },
+    descripcion: "Diseño exclusivo con ilustración frontal y correa ajustable."
   },
   {
     id: 3,
-    nombre: "Mini Satchel Écru",
-    precio: 1200,
-    moneda: "€",
-    material: "Cuero curtido vegetal tono crudo · Detalles de costura a mano",
-    estado: "Agotada",
+    nombre: "Chrome Kitty Bag",
+    precio: 30000,
+    moneda: "$",
+    material: "Cuero sintético blanco · Estampado gráfico negro y rosa",
+    estado: "Disponible",
     imagenes: [
-      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=800&q=80"
+      "./assets/cartera-3.jpg"
     ],
-    descripcion: "Proporción mini con compartimentos funcionales. Disponible únicamente por encargo personalizado."
+    tarjetero: {
+      nombre: "Tarjetero Chrome Kitty",
+      precio: 10000,
+      moneda: "$",
+      imagen: "./assets/tarjetero-3.jpg"
+    },
+    descripcion: "Estilo Y2K con tipografía gótica y correa desmontable."
   },
   {
     id: 4,
-    nombre: "Tote Pleated Sand",
-    precio: 1850,
-    moneda: "€",
-    material: "Piel flexible con plisado artesanal · Herrajes dorados mate",
+    nombre: "Pink Rush Camo Bag",
+    precio: 30000,
+    moneda: "$",
+    material: "Lona estampada camuflaje rosa y rojo · Asas en tono crema",
     estado: "Disponible",
     imagenes: [
-      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80"
+      "./assets/cartera-4.jpg"
     ],
-    descripcion: "Volumen suave y tacto sedoso con capacidad amplia para uso diario y ocasiones especiales."
+    tarjetero: {
+      nombre: "Tarjetero Pink Rush Camo",
+      precio: 10000,
+      moneda: "$",
+      imagen: "./assets/tarjetero-4.jpg"
+    },
+    descripcion: "Silueta estructurada ideal para uso diario o de noche."
   },
   {
     id: 5,
-    nombre: "Pouch Metal Étoile",
-    precio: 980,
-    moneda: "€",
-    material: "Seda tornasolada con apliques de pedrería y cadena desmontable",
+    nombre: "Leopard Chrome Kitty Bag",
+    precio: 30000,
+    moneda: "$",
+    material: "Lona estampada animal print · Detalles en tono crema",
     estado: "Agotada",
     imagenes: [
-      "https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80"
+      "./assets/cartera-5.jpg"
     ],
-    descripcion: "Pieza de noche de brillo sutil. Edición de confección artesanal limitada."
+    tarjetero: {
+      nombre: "Tarjetero Leopard Chrome",
+      precio: 10000,
+      moneda: "$",
+      imagen: "./assets/tarjetero-5.jpg"
+    },
+    descripcion: "Edición exclusiva animal print con correa desmontable. Disponible solo por encargo."
+  },
+  {
+    id: 6,
+    nombre: "Leopard Gothic Kitty Bag",
+    precio: 30000,
+    moneda: "$",
+    material: "Lona estampada leopardo café y rosa · Herrajes metálicos",
+    estado: "Agotada",
+    imagenes: [
+      "./assets/cartera-6.jpg"
+    ],
+    tarjetero: {
+      nombre: "Tarjetero Green Milo",
+      precio: 10000,
+      moneda: "$",
+      imagen: "./assets/tarjetero-6.jpg"
+    },
+    descripcion: "Diseño gótico animal print. Disponible solo por encargo."
+  },
+  {
+    id: 7,
+    nombre: "Pink Leopard Glasses Bag",
+    precio: 30000,
+    moneda: "$",
+    material: "Lona estampada leopardo rosa · Asas en tono crema",
+    estado: "Agotada",
+    imagenes: [
+      "./assets/cartera-7.jpg"
+    ],
+    tarjetero: {
+      nombre: "Tarjetero Pink Leopard",
+      precio: 10000,
+      moneda: "$",
+      imagen: "./assets/tarjetero-7.jpg"
+    },
+    descripcion: "Edición leopardo rosa con ilustración frontal. Disponible solo por encargo."
   }
 ];
 
@@ -102,6 +162,7 @@ const btnDescargarFicha = document.getElementById('btn-descargar-ficha');
 const btnCopiarMensaje = document.getElementById('btn-copiar-mensaje');
 const btnCopiarLabel = document.getElementById('btn-copiar-label');
 const linkInstagramDm = document.getElementById('link-instagram-dm');
+const linkWhatsapp = document.getElementById('link-whatsapp');
 
 // 3. RENDERIZAR CATÁLOGO
 function renderCatalogo() {
@@ -109,13 +170,16 @@ function renderCatalogo() {
 
   CARTERAS.forEach(cartera => {
     const isDisponible = cartera.estado === "Disponible";
-    const badgeClase = isDisponible ? "badge-disponible" : "badge-agotada";
-    const badgeTexto = isDisponible ? "Disponible" : "Agotada · Encargo";
+    const badgeHTML = isDisponible ? '' : `
+      <span class="absolute top-3 left-3 z-10 text-[11px] uppercase tracking-wider font-medium px-2.5 py-1 badge-agotada">
+        Solo Por Encargo
+      </span>
+    `;
     const botonTexto = isDisponible ? "Reservar Esta Pieza" : "Pedir por Encargo";
     const imagenesLista = cartera.imagenes && cartera.imagenes.length ? cartera.imagenes : [cartera.imagen];
 
     const card = document.createElement('article');
-    card.className = "group bg-white border border-stone-200/80 flex flex-col justify-between hover:border-stone-400 transition-all duration-300";
+    card.className = "group bg-transparent flex flex-col justify-between transition-all duration-300";
 
     // Generar slides de imágenes
     const slidesHTML = imagenesLista.map((imgUrl, index) => `
@@ -123,7 +187,7 @@ function renderCatalogo() {
         <img src="${imgUrl}" alt="${cartera.nombre} - vista ${index + 1}" 
              loading="lazy"
              onclick="abrirZoomModal('${imgUrl}', '${cartera.nombre} - Detalle ${index + 1}')"
-             class="w-full h-full object-cover object-center zoom-trigger hover:opacity-95 transition-opacity"
+             class="w-full h-full object-contain p-4 zoom-trigger hover:opacity-95 transition-opacity"
              onerror="this.onerror=null; this.parentElement.innerHTML='<div class=\\'w-full h-full img-fallback p-6 text-center\\'><span>${cartera.nombre}</span></div>';">
       </div>
     `).join('');
@@ -131,7 +195,7 @@ function renderCatalogo() {
     // Generar puntos indicadores (solo si hay más de 1 imagen)
     const tieneMultiples = imagenesLista.length > 1;
     const dotsHTML = tieneMultiples ? `
-      <div class="flex items-center justify-center gap-1.5 py-2.5 bg-white border-b border-stone-100">
+      <div class="flex items-center justify-center gap-1.5 py-2.5 bg-transparent">
         ${imagenesLista.map((_, i) => `
           <button type="button" 
                   aria-label="Ver imagen ${i + 1}"
@@ -144,18 +208,25 @@ function renderCatalogo() {
     card.innerHTML = `
       <div>
         <!-- Contenedor del Slider con soporte táctil -->
-        <div class="relative w-full aspect-[4/5] bg-stone-100 overflow-hidden">
+        <div class="relative w-full aspect-[4/5] bg-white overflow-hidden">
           <div id="slider-${cartera.id}" class="slider-cartera w-full h-full" onscroll="actualizarPuntosEnScroll(${cartera.id})">
             ${slidesHTML}
           </div>
           
-          <span class="absolute top-3 left-3 z-10 text-[11px] uppercase tracking-wider font-medium px-2.5 py-1 ${badgeClase}">
-            ${badgeTexto}
-          </span>
+          ${badgeHTML}
 
           <span class="absolute bottom-3 right-3 z-10 text-[10px] uppercase tracking-wider bg-black/60 text-white px-2 py-0.5 rounded backdrop-blur-sm pointer-events-none flex items-center gap-1">
             <span>🔍</span> zoom
           </span>
+
+          ${cartera.tarjetero ? `
+            <div onclick="abrirZoomModal('${cartera.tarjetero.imagen}', '${cartera.tarjetero.nombre} (Combo con ${cartera.nombre})')"
+                 title="Ver tarjetero a juego"
+                 class="absolute bottom-3 left-3 z-10 bg-white/95 p-1 rounded shadow-sm border border-stone-100 cursor-pointer hover:scale-105 transition-transform flex items-center gap-1.5">
+              <img src="${cartera.tarjetero.imagen}" alt="${cartera.tarjetero.nombre}" class="w-10 h-10 object-contain">
+              <span class="text-[9px] uppercase tracking-wider text-[#D91E77] font-semibold pr-1.5 leading-tight">Combo<br>Tarjetero</span>
+            </div>
+          ` : ''}
         </div>
 
         <!-- Indicador de puntos (dots) idéntico a Dior Galliano -->
@@ -172,12 +243,19 @@ function renderCatalogo() {
         </div>
       </div>
 
-      <div class="p-6 pt-0">
+      <div class="p-6 pt-0 ${cartera.tarjetero ? 'grid grid-cols-2 gap-2' : ''}">
         <button type="button" 
-                onclick="seleccionarCarteraYScrollear(${cartera.id})"
-                class="w-full py-3 text-xs uppercase tracking-widest border border-stone-300 hover:border-brand-dark hover:bg-brand-dark hover:text-white transition-all duration-200">
+                onclick="seleccionarCarteraYScrollear(${cartera.id}, false)"
+                class="w-full py-3 px-2 text-[11px] uppercase tracking-wider border border-stone-300 hover:border-brand-dark hover:bg-brand-dark hover:text-white transition-all duration-200">
           ${botonTexto}
         </button>
+        ${cartera.tarjetero ? `
+          <button type="button" 
+                  onclick="seleccionarCarteraYScrollear(${cartera.id}, true)"
+                  class="w-full py-3 px-2 text-[11px] uppercase tracking-wider bg-[#D91E77] text-white hover:bg-[#B0145F] transition-all duration-200 font-medium">
+            Combo + Tarjetero
+          </button>
+        ` : ''}
       </div>
     `;
 
@@ -202,7 +280,7 @@ function actualizarPuntosEnScroll(carteraId) {
   if (!slider) return;
   const card = slider.closest('article');
   if (!card) return;
-  
+
   const indice = Math.round(slider.scrollLeft / slider.offsetWidth);
   const dots = card.querySelectorAll('.dot-indicador');
   dots.forEach((dot, i) => {
@@ -225,7 +303,7 @@ function renderSelectorMiniaturas() {
     miniatura.type = "button";
     miniatura.id = `miniatura-${cartera.id}`;
     miniatura.className = `miniatura-cartera p-2 border border-stone-200 text-left flex flex-col items-center gap-1.5 cursor-pointer bg-white hover:border-stone-400 snap-start flex-shrink-0 w-full`;
-    
+
     miniatura.innerHTML = `
       <div class="w-full aspect-square bg-stone-100 overflow-hidden rounded-sm">
         <img src="${imagenPrincipal}" alt="${cartera.nombre}" class="w-full h-full object-cover"
@@ -245,34 +323,122 @@ function renderSelectorMiniaturas() {
   });
 }
 
+// 4B. RENDERIZAR SELECTOR DE MINIATURAS DE TARJETEROS EN EL FORMULARIO
+function renderSelectorMiniaturasTarjeteros() {
+  const cont = document.getElementById('selector-miniaturas-tarjeteros');
+  if (!cont) return;
+  cont.innerHTML = '';
+
+  CARTERAS.filter(c => c.tarjetero).forEach(cartera => {
+    const t = cartera.tarjetero;
+    const miniatura = document.createElement('button');
+    miniatura.type = "button";
+    miniatura.id = `miniatura-tarjetero-${cartera.id}`;
+    miniatura.className = `miniatura-tarjetero p-2 border border-stone-200 text-left flex flex-col items-center gap-1.5 cursor-pointer bg-white hover:border-[#D91E77] snap-start flex-shrink-0 w-full transition-all`;
+
+    miniatura.innerHTML = `
+      <div class="w-full aspect-square bg-white overflow-hidden rounded-sm">
+        <img src="${t.imagen}" alt="${t.nombre}" class="w-full h-full object-contain p-1">
+      </div>
+      <span class="text-[11px] font-medium text-stone-800 text-center leading-tight line-clamp-1">${t.nombre}</span>
+      <span class="text-[10px] text-[#D91E77] font-medium">${cartera.moneda || '$'}${(t.precio || 0).toLocaleString()}</span>
+    `;
+
+    miniatura.addEventListener('click', () => {
+      toggleTarjeteroSeleccionado(cartera.id);
+    });
+
+    cont.appendChild(miniatura);
+  });
+}
+
 // 5. SELECCIÓN Y SINCRONIZACIÓN
-function establecerCarteraSeleccionada(id) {
-  carteraSeleccionadaId = id;
-  inputCarteraId.value = id;
+let tarjeteroSeleccionadoId = null;
 
-  const cartera = CARTERAS.find(c => c.id === id);
-
-  // Actualizar estilos de miniaturas activas
+function actualizarEstilosMiniaturas() {
   document.querySelectorAll('.miniatura-cartera').forEach(el => el.classList.remove('seleccionada'));
-  const miniaturaActiva = document.getElementById(`miniatura-${id}`);
-  if (miniaturaActiva) miniaturaActiva.classList.add('seleccionada');
+  if (carteraSeleccionadaId) {
+    const m = document.getElementById(`miniatura-${carteraSeleccionadaId}`);
+    if (m) m.classList.add('seleccionada');
+  }
 
-  // Actualizar texto explicativo
-  if (cartera) {
-    infoCarteraSeleccionada.textContent = `Seleccionada: ${cartera.nombre} (${cartera.moneda}${cartera.precio}) · Estado: ${cartera.estado}`;
-    
-    // Auto-seleccionar tipo de solicitud si está agotada
-    const radios = document.getElementsByName('tipo_solicitud');
-    if (cartera.estado === 'Agotada') {
-      radios[1].checked = true; // "Encargo / Lista de espera"
-    } else {
-      radios[0].checked = true; // "Reserva inmediata"
-    }
+  document.querySelectorAll('.miniatura-tarjetero').forEach(el => el.classList.remove('seleccionada'));
+  if (tarjeteroSeleccionadoId) {
+    const mt = document.getElementById(`miniatura-tarjetero-${tarjeteroSeleccionadoId}`);
+    if (mt) mt.classList.add('seleccionada');
   }
 }
 
-function seleccionarCarteraYScrollear(id) {
-  establecerCarteraSeleccionada(id);
+function obtenerTarjeteroSeleccionado() {
+  if (!tarjeteroSeleccionadoId) return null;
+  const origen = CARTERAS.find(c => c.id === tarjeteroSeleccionadoId);
+  return origen ? { ...origen.tarjetero, moneda: origen.moneda || '$' } : null;
+}
+
+function actualizarInfoSeleccion() {
+  const cartera = carteraSeleccionadaId ? CARTERAS.find(c => c.id === carteraSeleccionadaId) : null;
+  const tarjetero = obtenerTarjeteroSeleccionado();
+
+  if (cartera && tarjetero) {
+    const total = cartera.precio + (tarjetero.precio || 0);
+    infoCarteraSeleccionada.textContent = `Combo seleccionado: ${cartera.nombre} + ${tarjetero.nombre} (${cartera.moneda}${total.toLocaleString()}) · Estado: ${cartera.estado}`;
+  } else if (cartera) {
+    infoCarteraSeleccionada.textContent = `Seleccionada: ${cartera.nombre} (${cartera.moneda}${cartera.precio.toLocaleString()}) · Estado: ${cartera.estado}`;
+  } else if (tarjetero) {
+    infoCarteraSeleccionada.textContent = `Solo Tarjetero seleccionado: ${tarjetero.nombre} (${tarjetero.moneda}${(tarjetero.precio || 0).toLocaleString()}) · Sin cartera`;
+  } else {
+    infoCarteraSeleccionada.textContent = 'Selecciona una cartera y/o un tarjetero arriba.';
+  }
+}
+
+function toggleTarjeteroSeleccionado(id) {
+  tarjeteroSeleccionadoId = (tarjeteroSeleccionadoId === id) ? null : id;
+  actualizarEstilosMiniaturas();
+  actualizarInfoSeleccion();
+}
+
+function establecerCarteraSeleccionada(id, forzarCombo = null) {
+  // Si el usuario vuelve a hacer clic en la misma cartera sin forzar combo, la deselecciona (útil para llevar solo tarjetero)
+  if (forzarCombo === null && carteraSeleccionadaId === id) {
+    carteraSeleccionadaId = null;
+    inputCarteraId.value = '';
+  } else {
+    carteraSeleccionadaId = id;
+    inputCarteraId.value = id;
+    const cartera = CARTERAS.find(c => c.id === id);
+    if (forzarCombo === true && cartera && cartera.tarjetero) {
+      tarjeteroSeleccionadoId = cartera.id;
+    } else if (forzarCombo === false) {
+      tarjeteroSeleccionadoId = null;
+    }
+    if (cartera) {
+      const radios = document.getElementsByName('tipo_solicitud');
+      if (cartera.estado === 'Agotada') {
+        radios[1].checked = true;
+      } else {
+        radios[0].checked = true;
+      }
+    }
+  }
+  actualizarEstilosMiniaturas();
+  actualizarInfoSeleccion();
+}
+
+function seleccionarSoloTarjeteroYScrollear(carteraId) {
+  carteraSeleccionadaId = null;
+  inputCarteraId.value = '';
+  tarjeteroSeleccionadoId = carteraId;
+  actualizarEstilosMiniaturas();
+  actualizarInfoSeleccion();
+
+  const seccionReserva = document.getElementById('reserva');
+  if (seccionReserva) {
+    seccionReserva.scrollIntoView({ behavior: 'smooth' });
+  }
+}
+
+function seleccionarCarteraYScrollear(id, esCombo = false) {
+  establecerCarteraSeleccionada(id, esCombo);
   const seccionReserva = document.getElementById('reserva');
   if (seccionReserva) {
     seccionReserva.scrollIntoView({ behavior: 'smooth' });
@@ -312,31 +478,53 @@ function dibujarFichaEnCanvas(reserva, callback) {
   ctx.lineTo(width - 60, 115);
   ctx.stroke();
 
-  // Cargar imagen de la cartera para dibujarla en el canvas
+  // Cargar imagen principal (y secundaria si es combo)
+  const srcPrincipal = (reserva.cartera.imagenes && reserva.cartera.imagenes.length) ? reserva.cartera.imagenes[0] : reserva.cartera.imagen;
   const img = new Image();
   img.crossOrigin = 'anonymous';
 
-  img.onload = () => {
-    dibujarContenidoFicha(img);
+  const finalizarDibujo = (imagen1, imagen2) => {
+    dibujarContenidoFicha(imagen1, imagen2);
     if (callback) callback();
   };
 
-  img.onerror = () => {
-    // Si la imagen falla por CORS o no existe, dibujamos un contenedor elegante de fallback
-    dibujarContenidoFicha(null);
-    if (callback) callback();
+  const cargarSegundaSiCombo = (imagen1) => {
+    if (reserva.tarjetero && reserva.tarjetero.imagen) {
+      const img2 = new Image();
+      img2.crossOrigin = 'anonymous';
+      img2.onload = () => finalizarDibujo(imagen1, img2);
+      img2.onerror = () => finalizarDibujo(imagen1, null);
+      img2.src = reserva.tarjetero.imagen;
+    } else {
+      finalizarDibujo(imagen1, null);
+    }
   };
 
-  img.src = (reserva.cartera.imagenes && reserva.cartera.imagenes.length) ? reserva.cartera.imagenes[0] : reserva.cartera.imagen;
+  img.onload = () => cargarSegundaSiCombo(img);
+  img.onerror = () => cargarSegundaSiCombo(null);
+  img.src = srcPrincipal;
 
-  function dibujarContenidoFicha(imagenObj) {
+  function dibujarContenidoFicha(imagenObj, imagenTarjeteroObj) {
     const boxX = 60;
     const boxY = 135;
     const boxW = width - 120;
     const boxH = 300;
 
-    if (imagenObj) {
-      // Dibujar imagen centrada y recortada en el contenedor
+    if (imagenObj && imagenTarjeteroObj) {
+      // Dibujar ambos productos lado a lado (Combo)
+      const mitadW = (boxW - 20) / 2;
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillRect(boxX, boxY, boxW, boxH);
+      ctx.drawImage(imagenObj, boxX + 8, boxY + 25, mitadW - 16, boxH - 50);
+      ctx.drawImage(imagenTarjeteroObj, boxX + mitadW + 28, boxY + 55, mitadW - 36, boxH - 110);
+
+      // Signo '+' en el centro
+      ctx.fillStyle = '#D91E77';
+      ctx.font = 'bold 26px "Inter", sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('+', boxX + boxW / 2, boxY + boxH / 2 + 8);
+    } else if (imagenObj) {
+      // Dibujar imagen única centrada
       ctx.save();
       ctx.beginPath();
       ctx.rect(boxX, boxY, boxW, boxH);
@@ -417,12 +605,13 @@ function sanitizarTexto(str) {
 formularioReserva.addEventListener('submit', (e) => {
   e.preventDefault();
 
-  if (!carteraSeleccionadaId) {
-    alert("Por favor selecciona una de las 5 carteras antes de continuar.");
+  const tarjeteroElegido = obtenerTarjeteroSeleccionado();
+  if (!carteraSeleccionadaId && !tarjeteroElegido) {
+    alert("Por favor selecciona una cartera o un tarjetero antes de continuar.");
     return;
   }
 
-  const cartera = CARTERAS.find(c => c.id === parseInt(carteraSeleccionadaId));
+  const cartera = carteraSeleccionadaId ? CARTERAS.find(c => c.id === parseInt(carteraSeleccionadaId)) : null;
   const rawNombre = document.getElementById('nombre').value.trim();
   const rawInstagram = document.getElementById('instagram').value.trim().replace(/^@/, '');
   const tipoSolicitud = document.querySelector('input[name="tipo_solicitud"]:checked').value;
@@ -447,6 +636,32 @@ formularioReserva.addEventListener('submit', (e) => {
   const instagram = sanitizarTexto(rawInstagram);
   const comentarios = sanitizarTexto(rawComentarios);
 
+  const esCombo = Boolean(cartera && tarjeteroElegido);
+
+  let precioFinal = 0;
+  let nombreFinal = '';
+  let productoBase = null;
+
+  if (tarjeteroElegido && !cartera) {
+    precioFinal = tarjeteroElegido.precio || 0;
+    nombreFinal = tarjeteroElegido.nombre;
+    productoBase = {
+      nombre: nombreFinal,
+      precio: precioFinal,
+      moneda: tarjeteroElegido.moneda || '$',
+      estado: 'Disponible',
+      imagen: tarjeteroElegido.imagen
+    };
+  } else {
+    precioFinal = esCombo ? cartera.precio + (tarjeteroElegido.precio || 0) : cartera.precio;
+    nombreFinal = esCombo ? `${cartera.nombre} + ${tarjeteroElegido.nombre}` : cartera.nombre;
+    productoBase = {
+      ...cartera,
+      nombre: nombreFinal,
+      precio: precioFinal
+    };
+  }
+
   // Generación de código único de reserva (ej: MA-8921)
   const codigo = `MA-${Math.floor(1000 + Math.random() * 9000)}`;
 
@@ -456,17 +671,18 @@ formularioReserva.addEventListener('submit', (e) => {
     instagram,
     tipoSolicitud,
     comentarios,
-    cartera,
+    cartera: productoBase,
+    tarjetero: esCombo ? tarjeteroElegido : null,
     fecha: new Date().toLocaleDateString('es-ES')
   };
 
   // Texto preparado para copiar
-  const mensajeFormateado = 
-`Hola ${CONFIG.NOMBRE_MARCA}! 👋
+  const mensajeFormateado =
+    `Hola ${CONFIG.NOMBRE_MARCA}! 👋
 Quiero coordinar la reserva de la pieza:
 
-👜 Modelo: ${cartera.nombre}
-🏷️ Precio: ${cartera.moneda}${cartera.precio}
+👜 Modelo: ${nombreFinal}
+🏷️ Precio: ${productoBase.moneda}${precioFinal.toLocaleString()}
 📌 Código: ${codigo}
 👤 Nombre: ${nombre}
 📲 Mi Instagram: @${instagram}
@@ -478,6 +694,9 @@ Quiero coordinar la reserva de la pieza:
   resumenCodigo.textContent = codigo;
   resumenTexto.textContent = mensajeFormateado;
   linkInstagramDm.href = `https://ig.me/m/${CONFIG.USUARIO_INSTAGRAM}`;
+  if (linkWhatsapp) {
+    linkWhatsapp.href = `https://wa.me/${CONFIG.WHATSAPP_NUMERO}?text=${encodeURIComponent(mensajeFormateado)}`;
+  }
 
   // Dibujar Canvas
   dibujarFichaEnCanvas(ultimaReserva, () => {
@@ -558,6 +777,15 @@ window.addEventListener('keydown', (e) => {
   }
 });
 
+// Copiar mensaje automáticamente al hacer clic en "Abrir Instagram DM y Enviar"
+if (linkInstagramDm) {
+  linkInstagramDm.addEventListener('click', () => {
+    if (resumenTexto && resumenTexto.textContent && navigator.clipboard) {
+      navigator.clipboard.writeText(resumenTexto.textContent).catch(() => {});
+    }
+  });
+}
+
 // Descargar Ficha como PNG
 btnDescargarFicha.addEventListener('click', () => {
   if (!ultimaReserva) return;
@@ -591,10 +819,52 @@ btnCopiarMensaje.addEventListener('click', async () => {
   }
 });
 
+// 3B. RENDERIZAR SECCIÓN DE TARJETEROS & COMBOS
+function renderTarjeteros() {
+  const gridTarjeteros = document.getElementById('grid-tarjeteros');
+  if (!gridTarjeteros) return;
+  gridTarjeteros.innerHTML = '';
+
+  const tarjeteros = CARTERAS.filter(c => c.tarjetero);
+  tarjeteros.forEach(cartera => {
+    const t = cartera.tarjetero;
+    const isDisponible = cartera.estado === "Disponible";
+    const badgeTarjetero = isDisponible ? '' : `
+      <span class="absolute top-2 left-2 z-10 text-[10px] uppercase tracking-wider font-medium px-2 py-0.5 badge-agotada">
+        Solo Por Encargo
+      </span>
+    `;
+    const item = document.createElement('article');
+    item.className = "group bg-transparent flex flex-col items-center text-center transition-all duration-300";
+
+    item.innerHTML = `
+      <div class="relative w-full aspect-square bg-white overflow-hidden mb-3">
+        ${badgeTarjetero}
+        <img src="${t.imagen}" alt="${t.nombre}"
+             loading="lazy"
+             onclick="abrirZoomModal('${t.imagen}', '${t.nombre} · Combo con ${cartera.nombre}')"
+             class="w-full h-full object-contain p-3 zoom-trigger hover:scale-105 transition-transform duration-300">
+      </div>
+      <h3 class="font-serif text-base sm:text-lg text-brand-dark">${t.nombre}</h3>
+      ${t.precio !== undefined ? `<p class="text-sm font-medium text-stone-900 mt-0.5">${t.moneda || '$'}${t.precio.toLocaleString()}</p>` : ''}
+      <p class="text-[11px] text-[#D91E77] font-medium mt-0.5 mb-3">Hace combo con ${cartera.nombre}</p>
+      <button type="button"
+              onclick="seleccionarSoloTarjeteroYScrollear(${cartera.id})"
+              class="w-full py-2.5 px-3 text-[11px] uppercase tracking-wider border border-stone-300 hover:border-[#D91E77] hover:bg-[#D91E77] hover:text-white transition-all duration-200">
+        Reservar Solo Tarjetero
+      </button>
+    `;
+
+    gridTarjeteros.appendChild(item);
+  });
+}
+
 // 9. INICIALIZACIÓN
 document.addEventListener('DOMContentLoaded', () => {
   renderCatalogo();
+  renderTarjeteros();
   renderSelectorMiniaturas();
+  renderSelectorMiniaturasTarjeteros();
   // Seleccionar la primera por defecto para agilizar la interacción
   establecerCarteraSeleccionada(CARTERAS[0].id);
 });
